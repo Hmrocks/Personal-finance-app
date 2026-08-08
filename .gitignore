@@ -1,0 +1,12 @@
+# Unrelated subfolders
+lead-qual-agents/
+career/
+
+# Python / Streamlit junk (optional but recommended)
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+.env
+.DS_Store
